@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <title>CodeUnit | Black Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">CODE<span>UNIT</span></a>
+            <div class="nav-stats">VÍCTIMAS: <span id="win-count">0</span></div>
+        </div>
+    </nav>
+
+    <div id="game-container">
+        <header class="game-header">
+            <h1>DARK WORDLE</h1>
+        </header>
+
+        <section class="protocol-section">
+            <div class="protocol-item">
+                <div class="tile correct"></div>
+                <span>Letra y posición correcta</span>
+            </div>
+            <div class="protocol-item">
+                <div class="tile present"></div>
+                <span>Letra correcta, posición incorrecta</span>
+            </div>
+            <div class="protocol-item">
+                <div class="tile absent"></div>
+                <span>Letra incorrecta</span>
+            </div>
+        </section>
+
+        <main class="main-layout">
+            <div id="board-container">
+                <div id="board"></div>
+            </div>
+        </main>
+
+        <div id="info-area">
+            <div id="msg"></div>
+            <button id="reset-btn" class="hidden">NUEVA EJECUCIÓN</button>
+            <div class="hint-box">
+                <button id="hint-btn"><i class="fas fa-skull"></i> PISTA </button>
+                <p id="hint-text" class="hidden"></p>
+            </div>
+        </div>
+
+        <div id="keyboard">
+            <div class="k-row" id="row-n"></div>
+            <div class="k-row" id="row-1"></div>
+            <div class="k-row" id="row-2"></div>
+            <div class="k-row" id="row-3"></div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>SISTEMA DESARROLLADO POR <strong>CODEUNIT</strong></p>
+            <div class="footer-links">
+                <a href="mailto:codeunit.it@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="https://codeunit-it.github.io" target="_blank"><i class="fas fa-globe"></i></a>
+            </div>
+            <p class="version">v2.6 Black Edition | Concordia, AR</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
